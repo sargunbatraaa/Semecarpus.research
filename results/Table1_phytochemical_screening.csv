@@ -1,0 +1,9 @@
+Phytochemical_Class,Seed_Extract_Result,Experimental_Observation,Leaf_Extract_Mohanta_2020,Seed_vs_Leaf_Comparison,Mechanistic_Interpretation
+Flavonoids,Positive,Red,Positive (reported),Present in both,Plausible reducing/chelating agent
+Saponins,Negative,No colour,Positive,Inverted (absent in seed),Not extracted or below detection
+Steroids,Positive,Reddish brown,Negative,Inverted (present in seed),Seed lipid/sterol fraction
+Terpenoids,Positive,Reddish brown,Not emphasized,Present in seed,Plausible capping/bioactive class
+Phenolics and tannins,Negative,No colour,Positive,Inverted (absent in aqueous seed),"Seed phenolics/bhilawanols are oil-associated, poorly water-soluble"
+Reducing sugars,Positive,Green,Negative,Inverted (present in seed),Plausible mild reducing agent
+Alkaloids,Negative,No colour,Positive,Inverted (absent in seed),Absent or below qualitative test threshold
+Glycosides,Positive,Brown ring,Not emphasized,Present in seed,Water-soluble polar bioactive/capping class

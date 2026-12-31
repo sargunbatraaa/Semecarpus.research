@@ -1,0 +1,612 @@
+{
+  "schema_version": "1.0",
+  "provenance": "Generated programmatically by src/01_verify_wetlab_spectra.py from uploaded raw ASCII exports and results/Table1-Table5 CSV files.",
+  "study": {
+    "title": "Semecarpus anacardium Aqueous Seed Extract and Unoptimized 1:9 Ag/Cu Salt Reactions",
+    "authors": [
+      {
+        "name": "Sargunsingh Jasmeetsingh Batra",
+        "orcid": "0009-0002-8314-6947",
+        "email": "sargunbatraa@gmail.com"
+      },
+      {
+        "name": "Yash Chandrakant Hirap"
+      }
+    ],
+    "affiliation": "Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, Maharashtra, India"
+  },
+  "raw_files": {
+    "Extract.txt": {
+      "bytes": 66126,
+      "sha256_16": "2b2199559331c992"
+    },
+    "Ag.txt": {
+      "bytes": 66118,
+      "sha256_16": "3c0360c7a5a09ded"
+    },
+    "Cu.txt": {
+      "bytes": 66134,
+      "sha256_16": "300bbf1377b9b196"
+    },
+    "Batra-Ag 6 OCT 2026 1.txt": {
+      "bytes": 48345,
+      "sha256_16": "d14feab02a0107cd"
+    },
+    "Batra-Cu 6 OCT 2026 1.txt": {
+      "bytes": 48337,
+      "sha256_16": "17a21940e47480a3"
+    }
+  },
+  "phytochemical_screening": [
+    {
+      "Phytochemical_Class": "Flavonoids",
+      "Seed_Extract_Result": "Positive",
+      "Experimental_Observation": "Red",
+      "Leaf_Extract_Mohanta_2020": "Positive (reported)",
+      "Seed_vs_Leaf_Comparison": "Present in both",
+      "Mechanistic_Interpretation": "Plausible reducing/chelating agent"
+    },
+    {
+      "Phytochemical_Class": "Saponins",
+      "Seed_Extract_Result": "Negative",
+      "Experimental_Observation": "No colour",
+      "Leaf_Extract_Mohanta_2020": "Positive",
+      "Seed_vs_Leaf_Comparison": "Inverted (absent in seed)",
+      "Mechanistic_Interpretation": "Not extracted or below detection"
+    },
+    {
+      "Phytochemical_Class": "Steroids",
+      "Seed_Extract_Result": "Positive",
+      "Experimental_Observation": "Reddish brown",
+      "Leaf_Extract_Mohanta_2020": "Negative",
+      "Seed_vs_Leaf_Comparison": "Inverted (present in seed)",
+      "Mechanistic_Interpretation": "Seed lipid/sterol fraction"
+    },
+    {
+      "Phytochemical_Class": "Terpenoids",
+      "Seed_Extract_Result": "Positive",
+      "Experimental_Observation": "Reddish brown",
+      "Leaf_Extract_Mohanta_2020": "Not emphasized",
+      "Seed_vs_Leaf_Comparison": "Present in seed",
+      "Mechanistic_Interpretation": "Plausible capping/bioactive class"
+    },
+    {
+      "Phytochemical_Class": "Phenolics and tannins",
+      "Seed_Extract_Result": "Negative",
+      "Experimental_Observation": "No colour",
+      "Leaf_Extract_Mohanta_2020": "Positive",
+      "Seed_vs_Leaf_Comparison": "Inverted (absent in aqueous seed)",
+      "Mechanistic_Interpretation": "Seed phenolics/bhilawanols are oil-associated, poorly water-soluble"
+    },
+    {
+      "Phytochemical_Class": "Reducing sugars",
+      "Seed_Extract_Result": "Positive",
+      "Experimental_Observation": "Green",
+      "Leaf_Extract_Mohanta_2020": "Negative",
+      "Seed_vs_Leaf_Comparison": "Inverted (present in seed)",
+      "Mechanistic_Interpretation": "Plausible mild reducing agent"
+    },
+    {
+      "Phytochemical_Class": "Alkaloids",
+      "Seed_Extract_Result": "Negative",
+      "Experimental_Observation": "No colour",
+      "Leaf_Extract_Mohanta_2020": "Positive",
+      "Seed_vs_Leaf_Comparison": "Inverted (absent in seed)",
+      "Mechanistic_Interpretation": "Absent or below qualitative test threshold"
+    },
+    {
+      "Phytochemical_Class": "Glycosides",
+      "Seed_Extract_Result": "Positive",
+      "Experimental_Observation": "Brown ring",
+      "Leaf_Extract_Mohanta_2020": "Not emphasized",
+      "Seed_vs_Leaf_Comparison": "Present in seed",
+      "Mechanistic_Interpretation": "Water-soluble polar bioactive/capping class"
+    }
+  ],
+  "synthesis_conditions": [
+    {
+      "Parameter": "Plant Material",
+      "Present_Study_Condition": "Semecarpus anacardium mature seeds (washed, shade-dried 7-10 days)",
+      "Literature_Benchmark": "Leaf (Mohanta 2020); Leaf/Stem (Pagolu 2024); Methanolic nut (Lavudi 2022)"
+    },
+    {
+      "Parameter": "Aqueous Extraction",
+      "Present_Study_Condition": "10 g seed powder in 100 mL distilled water; 60-70 C, 30 min, stirring; Whatman No. 1; stored 4 C",
+      "Literature_Benchmark": "Leaf boiled / 70-80 C aqueous (Pagolu 2024); methanolic nut (Lavudi 2022)"
+    },
+    {
+      "Parameter": "Metal Precursors",
+      "Present_Study_Condition": "1 mM AgNO3 (200 mL) and 1 mM CuSO4.5H2O (200 mL) in distilled water (colourless)",
+      "Literature_Benchmark": "1 mM AgNO3 only in published S. anacardium studies; no prior Cu report"
+    },
+    {
+      "Parameter": "Extract : Metal Ratio",
+      "Present_Study_Condition": "1:9 (v/v) (10 mL extract + 90 mL metal salt solution)",
+      "Literature_Benchmark": "1:9 (Mohanta 2020); 1:4 (Pagolu 2024); 1:2 (Lavudi 2022)"
+    },
+    {
+      "Parameter": "Temperature & pH",
+      "Present_Study_Condition": "Room temperature (no heating); unadjusted native pH",
+      "Literature_Benchmark": "60 C overnight at pH 7.5 (Mohanta 2020); heated 5 h (Pagolu 2024)"
+    },
+    {
+      "Parameter": "Incubation & Workup",
+      "Present_Study_Condition": "24 h (Ag flask foil-wrapped); unwashed, unpurified aqueous mixtures",
+      "Literature_Benchmark": "Centrifuged, washed, dried purified NPs (Mohanta 2020; Pagolu 2024)"
+    },
+    {
+      "Parameter": "Visual Response",
+      "Present_Study_Condition": "Within 5 min: Ag dark brown, Cu reddish-brown; 1:9 extract:dw control pale brown",
+      "Literature_Benchmark": "Dark brown colour change accompanied by confirmed Ag SPR band"
+    }
+  ],
+  "uvvis_verified": {
+    "wavelength_range_nm": [
+      200.0,
+      900.0
+    ],
+    "step_nm": 0.2,
+    "n_points": 3501,
+    "extract_uv_peak_nm": 288.0,
+    "extract_uv_peak_abs": 0.208265,
+    "ag_uv_peak_nm": 287.8,
+    "ag_uv_peak_abs": 0.250174,
+    "ag_uv_peak_delta_abs": 0.042065,
+    "ag_400_450_mean_abs": 0.235969,
+    "ag_400_450_mean_delta_abs": 0.043813,
+    "ag_400_450_sd_delta_abs": 0.000433,
+    "cu_269_peak_nm": 269.6,
+    "cu_269_peak_abs": 0.477707,
+    "cu_269_peak_delta_abs": 0.338354,
+    "cu_289_peak_nm": 289.2,
+    "cu_289_peak_abs": 0.421504,
+    "cu_289_peak_delta_abs": 0.213793,
+    "cu_main_band_nm": 432.6,
+    "cu_main_band_abs": 0.864615,
+    "cu_main_band_delta_abs": 0.672389,
+    "cu_baseline_method": "linear(360,480)",
+    "cu_main_band_baseline_corr_abs": 0.462,
+    "cu_main_band_fwhm_nm": 30.83,
+    "cu_2gaussian_fit": {
+      "comp1_center_nm": 421.95,
+      "comp1_amp": 0.3609,
+      "comp1_fwhm_nm": 32.27,
+      "comp2_center_nm": 434.35,
+      "comp2_amp": 0.2057,
+      "comp2_fwhm_nm": 10.98,
+      "r_squared": 0.99714,
+      "second_deriv_minima_nm": [
+        417.8,
+        433.8
+      ]
+    },
+    "cu_tauc_direct_allowed": {
+      "basis": "baseline_corr_A (linear(360,480))",
+      "edge_nm": [
+        435.0,
+        439.0
+      ],
+      "eg_ev": 2.8045,
+      "r_squared": 0.99961
+    },
+    "cu_545_peak_nm": 545.8,
+    "cu_545_peak_abs": 0.417237,
+    "cu_545_peak_delta_abs": 0.238749
+  },
+  "ftir_verified": {
+    "wavenumber_range_cm1": [
+      399.26,
+      4000.36
+    ],
+    "n_points": 1868,
+    "shared_bands": {
+      "oh_stretch_ag_cm1": 3325.28,
+      "oh_stretch_cu_cm1": 3323.35,
+      "hoh_bend_ag_cm1": 1635.64,
+      "hoh_bend_cu_cm1": 1635.64,
+      "ch_cn_ag_cm1": 1386.82,
+      "ch_cn_cu_cm1": 1386.82
+    },
+    "cu_only_bands": {
+      "co_1260_cm1": 1259.52,
+      "co_1260_delta_abs_cu_minus_ag": 0.0037,
+      "coc_so4_1144_cm1": 1143.79,
+      "coc_so4_1144_delta_abs_cu_minus_ag": 0.0046
+    },
+    "table4_rows": [
+      {
+        "Region_cm-1": "3300-3450",
+        "Ag_Shimadzu_Peak_cm-1": "3325.28",
+        "Ag_Transmittance_pct": 49.51,
+        "Ag_Absorbance": 0.3053,
+        "Cu_Shimadzu_Peak_cm-1": 3323.35,
+        "Cu_Transmittance_pct": 48.95,
+        "Cu_Absorbance": 0.3103,
+        "Delta_A_Cu_minus_Ag": 0.005,
+        "Functional_Group_Assignment": "O-H / N-H stretching (water + extract hydroxyls)",
+        "Comparative_Interpretation": "Water O-H dominates both; matrix shared, capping unproven",
+        "Literature_Reference": "3401 (Pagolu); 3735.9 (Mohanta)"
+      },
+      {
+        "Region_cm-1": "2100-2250",
+        "Ag_Shimadzu_Peak_cm-1": "2110.12",
+        "Ag_Transmittance_pct": 95.86,
+        "Ag_Absorbance": 0.0184,
+        "Cu_Shimadzu_Peak_cm-1": 2112.05,
+        "Cu_Transmittance_pct": 95.75,
+        "Cu_Absorbance": 0.0188,
+        "Delta_A_Cu_minus_Ag": 0.0005,
+        "Functional_Group_Assignment": "Weak band (water combination band ~2110 cm^-1)",
+        "Comparative_Interpretation": "Minor in both; Cu also shows weak 2191.13 cm^-1",
+        "Literature_Reference": "2358 (Pagolu); 2247.3 (Mohanta)"
+      },
+      {
+        "Region_cm-1": "1600-1650",
+        "Ag_Shimadzu_Peak_cm-1": "1635.64",
+        "Ag_Transmittance_pct": 71.26,
+        "Ag_Absorbance": 0.1472,
+        "Cu_Shimadzu_Peak_cm-1": 1635.64,
+        "Cu_Transmittance_pct": 70.76,
+        "Cu_Absorbance": 0.1502,
+        "Delta_A_Cu_minus_Ag": 0.003,
+        "Functional_Group_Assignment": "H-O-H bending (water) overlapping C=O / aromatic C=C",
+        "Comparative_Interpretation": "Identical position in Ag and Cu; water overlap masks binding",
+        "Literature_Reference": "1608/1616 (Pagolu); 1537.6/1717.1 (Mohanta)"
+      },
+      {
+        "Region_cm-1": "1350-1400",
+        "Ag_Shimadzu_Peak_cm-1": "1386.82",
+        "Ag_Transmittance_pct": 91.3,
+        "Ag_Absorbance": 0.0395,
+        "Cu_Shimadzu_Peak_cm-1": 1386.82,
+        "Cu_Transmittance_pct": 90.31,
+        "Cu_Absorbance": 0.0443,
+        "Delta_A_Cu_minus_Ag": 0.0047,
+        "Functional_Group_Assignment": "C-H bending / C-N stretching (NO3- in Ag may contribute)",
+        "Comparative_Interpretation": "Identical in Ag and Cu; matches leaf/stem 1388 cm^-1",
+        "Literature_Reference": "1388 (Pagolu leaf & stem)"
+      },
+      {
+        "Region_cm-1": "1240-1280",
+        "Ag_Shimadzu_Peak_cm-1": "Not observed",
+        "Ag_Transmittance_pct": 91.49,
+        "Ag_Absorbance": 0.0386,
+        "Cu_Shimadzu_Peak_cm-1": 1259.52,
+        "Cu_Transmittance_pct": 90.72,
+        "Cu_Absorbance": 0.0423,
+        "Delta_A_Cu_minus_Ag": 0.0037,
+        "Functional_Group_Assignment": "C-O stretching (phenols/alcohols/flavonoid ethers)",
+        "Comparative_Interpretation": "Observed in Cu only; isolated by A_Cu - A_Ag water cancellation",
+        "Literature_Reference": "Not observed in unwashed Ag"
+      },
+      {
+        "Region_cm-1": "1120-1170",
+        "Ag_Shimadzu_Peak_cm-1": "Not observed",
+        "Ag_Transmittance_pct": 91.48,
+        "Ag_Absorbance": 0.0387,
+        "Cu_Shimadzu_Peak_cm-1": 1143.79,
+        "Cu_Transmittance_pct": 90.52,
+        "Cu_Absorbance": 0.0433,
+        "Delta_A_Cu_minus_Ag": 0.0046,
+        "Functional_Group_Assignment": "C-O-C stretching overlapping SO4^2- from CuSO4",
+        "Comparative_Interpretation": "Observed in Cu only; sulfate contribution cannot be excluded",
+        "Literature_Reference": "1124/1131 in washed leaf/stem (Pagolu)"
+      },
+      {
+        "Region_cm-1": "Below 500",
+        "Ag_Shimadzu_Peak_cm-1": "480.28",
+        "Ag_Transmittance_pct": 30.17,
+        "Ag_Absorbance": 0.5205,
+        "Cu_Shimadzu_Peak_cm-1": 468.7,
+        "Cu_Transmittance_pct": 28.71,
+        "Cu_Absorbance": 0.5419,
+        "Delta_A_Cu_minus_Ag": 0.0214,
+        "Functional_Group_Assignment": "Near-limit bands (480.28/420.48 Ag; 468.70/457.13/410.84 Cu)",
+        "Comparative_Interpretation": "At 400 cm^-1 instrument limit; non-diagnostic without XRD/XPS",
+        "Literature_Reference": "None reported <500 cm^-1"
+      }
+    ]
+  },
+  "antibacterial_zoi": [
+    {
+      "Sample": "Aqueous Seed Extract (100%)",
+      "Category": "Test Extract",
+      "B_subtilis_ZOI_mm": 25.0,
+      "E_coli_ZOI_mm": 29.0,
+      "Rel_Activity_B_subtilis_pct": 92.6,
+      "Rel_Activity_E_coli_pct": 193.3,
+      "Gram_Neg_to_Pos_Ratio": 1.16,
+      "Notes": "Active against both; exceeds Streptomycin against E. coli"
+    },
+    {
+      "Sample": "AgNPs Reaction Mixture (1:9)",
+      "Category": "Metal Mixture",
+      "B_subtilis_ZOI_mm": 0.0,
+      "E_coli_ZOI_mm": 0.0,
+      "Rel_Activity_B_subtilis_pct": 0.0,
+      "Rel_Activity_E_coli_pct": 0.0,
+      "Gram_Neg_to_Pos_Ratio": NaN,
+      "Notes": "No measurable zone (10% extract dilution; unconfirmed AgNPs)"
+    },
+    {
+      "Sample": "CuNPs Reaction Mixture (1:9)",
+      "Category": "Metal Mixture",
+      "B_subtilis_ZOI_mm": 0.0,
+      "E_coli_ZOI_mm": 0.0,
+      "Rel_Activity_B_subtilis_pct": 0.0,
+      "Rel_Activity_E_coli_pct": 0.0,
+      "Gram_Neg_to_Pos_Ratio": NaN,
+      "Notes": "No measurable zone (10% extract dilution; unpurified Cu species)"
+    },
+    {
+      "Sample": "Streptomycin (+ve Control)",
+      "Category": "Positive Control",
+      "B_subtilis_ZOI_mm": 27.0,
+      "E_coli_ZOI_mm": 15.0,
+      "Rel_Activity_B_subtilis_pct": 100.0,
+      "Rel_Activity_E_coli_pct": 100.0,
+      "Gram_Neg_to_Pos_Ratio": 0.56,
+      "Notes": "Reference antibiotic benchmark"
+    },
+    {
+      "Sample": "Distilled Water (-ve Control)",
+      "Category": "Negative Control",
+      "B_subtilis_ZOI_mm": 0.0,
+      "E_coli_ZOI_mm": 0.0,
+      "Rel_Activity_B_subtilis_pct": 0.0,
+      "Rel_Activity_E_coli_pct": 0.0,
+      "Gram_Neg_to_Pos_Ratio": NaN,
+      "Notes": "No inhibition (clean negative control)"
+    },
+    {
+      "Sample": "Ethanol (-ve Control)",
+      "Category": "Negative Control",
+      "B_subtilis_ZOI_mm": 0.0,
+      "E_coli_ZOI_mm": 0.0,
+      "Rel_Activity_B_subtilis_pct": 0.0,
+      "Rel_Activity_E_coli_pct": 0.0,
+      "Gram_Neg_to_Pos_Ratio": NaN,
+      "Notes": "No inhibition (clean negative control)"
+    }
+  ],
+  "verification_summary": {
+    "n_checks": 29,
+    "n_passed": 29,
+    "n_failed": 0,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "metric": "Extract UV peak (nm)",
+        "computed": 288.0,
+        "expected": 288.0,
+        "abs_diff": 0.0,
+        "tolerance": 0.2,
+        "status": "PASS"
+      },
+      {
+        "metric": "Extract UV peak (AU)",
+        "computed": 0.208265,
+        "expected": 0.208265,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Ag UV peak (nm)",
+        "computed": 287.8,
+        "expected": 287.8,
+        "abs_diff": 0.0,
+        "tolerance": 0.2,
+        "status": "PASS"
+      },
+      {
+        "metric": "Ag UV peak (AU)",
+        "computed": 0.250174,
+        "expected": 0.250174,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Ag 400-450 nm mean Delta-A",
+        "computed": 0.043813,
+        "expected": 0.043813,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 269.6 nm peak (nm)",
+        "computed": 269.6,
+        "expected": 269.6,
+        "abs_diff": 0.0,
+        "tolerance": 0.2,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 269.6 nm peak (AU)",
+        "computed": 0.477707,
+        "expected": 0.477707,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 289.2 nm peak (nm)",
+        "computed": 289.2,
+        "expected": 289.2,
+        "abs_diff": 0.0,
+        "tolerance": 0.2,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 432.6 nm peak (nm)",
+        "computed": 432.6,
+        "expected": 432.6,
+        "abs_diff": 0.0,
+        "tolerance": 0.2,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 432.6 nm peak (AU)",
+        "computed": 0.864615,
+        "expected": 0.864615,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 432.6 nm Delta-A",
+        "computed": 0.672389,
+        "expected": 0.672389,
+        "abs_diff": 0.0,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 432.6 nm FWHM (nm)",
+        "computed": 30.834186,
+        "expected": 30.82,
+        "abs_diff": 0.014186,
+        "tolerance": 0.5,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu Gaussian 1 center (nm)",
+        "computed": 421.951323,
+        "expected": 421.95,
+        "abs_diff": 0.001323,
+        "tolerance": 0.6,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu Gaussian 2 center (nm)",
+        "computed": 434.35114,
+        "expected": 434.35,
+        "abs_diff": 0.00114,
+        "tolerance": 0.6,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 2-Gaussian R^2",
+        "computed": 0.997137,
+        "expected": 0.99736,
+        "abs_diff": 0.000223,
+        "tolerance": 0.003,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu Tauc Eg (eV)",
+        "computed": 2.804517,
+        "expected": 2.805,
+        "abs_diff": 0.000483,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu Tauc R^2",
+        "computed": 0.999607,
+        "expected": 0.99961,
+        "abs_diff": 3e-06,
+        "tolerance": 0.002,
+        "status": "PASS"
+      },
+      {
+        "metric": "Cu 545.8 nm peak (nm)",
+        "computed": 545.8,
+        "expected": 545.8,
+        "abs_diff": 0.0,
+        "tolerance": 0.4,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Ag 3325.28 %T",
+        "computed": 49.514085,
+        "expected": 49.51,
+        "abs_diff": 0.004085,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu 3323.35 %T",
+        "computed": 48.948553,
+        "expected": 48.95,
+        "abs_diff": 0.001447,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Ag 1635.64 %T",
+        "computed": 71.258633,
+        "expected": 71.26,
+        "abs_diff": 0.001367,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu 1635.64 %T",
+        "computed": 70.761667,
+        "expected": 70.76,
+        "abs_diff": 0.001667,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Ag 1386.82 %T",
+        "computed": 91.296687,
+        "expected": 91.3,
+        "abs_diff": 0.003313,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu 1386.82 %T",
+        "computed": 90.311105,
+        "expected": 90.31,
+        "abs_diff": 0.001105,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu 1386.82 Delta-A",
+        "computed": 0.004714,
+        "expected": 0.0047,
+        "abs_diff": 1.4e-05,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu-only 1259.52 %T",
+        "computed": 90.723571,
+        "expected": 90.72,
+        "abs_diff": 0.003571,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu-only 1259.52 Delta-A",
+        "computed": 0.003654,
+        "expected": 0.0037,
+        "abs_diff": 4.6e-05,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu-only 1143.79 %T",
+        "computed": 90.518606,
+        "expected": 90.52,
+        "abs_diff": 0.001394,
+        "tolerance": 0.02,
+        "status": "PASS"
+      },
+      {
+        "metric": "FTIR Cu-only 1143.79 Delta-A",
+        "computed": 0.004569,
+        "expected": 0.0046,
+        "abs_diff": 3.1e-05,
+        "tolerance": 0.0005,
+        "status": "PASS"
+      }
+    ]
+  }
+}

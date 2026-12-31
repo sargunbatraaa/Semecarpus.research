@@ -1,0 +1,63 @@
+{
+  "rejected_ecoli_gyrb_structures": [
+    {
+      "pdb_id": "4DUH",
+      "resolution_a": 1.5,
+      "native_lig": "RLI",
+      "mode1_rmsd_a": 7.183,
+      "best_of_9_rmsd_a": 0.424,
+      "reason": "Mode 1 flipped pose >= 2.0 A"
+    },
+    {
+      "pdb_id": "6F86",
+      "resolution_a": 1.9,
+      "native_lig": "CWW",
+      "mode1_rmsd_a": 2.836,
+      "best_of_9_rmsd_a": 2.114,
+      "reason": "Mode 1 >= 2.0 A"
+    }
+  ],
+  "validation": {
+    "4KFG": {
+      "target_name": "E. coli DNA Gyrase B",
+      "resolution_a": 1.6,
+      "native_ligand": "DOO",
+      "grid_center": [
+        29.715,
+        18.849,
+        -5.23
+      ],
+      "grid_size_a": [
+        24.0,
+        24.0,
+        24.0
+      ],
+      "mode1_score_kcal_mol": -9.514,
+      "mode1_rmsd_a": 1.22,
+      "best_of_9_rmsd_a": 1.22,
+      "best_rmsd_mode": 1,
+      "gate_passed": true
+    },
+    "3OIG": {
+      "target_name": "B. subtilis FabI (Enoyl-ACP Reductase)",
+      "resolution_a": 1.25,
+      "native_ligand": "IMJ",
+      "grid_center": [
+        17.501,
+        -54.325,
+        95.872
+      ],
+      "grid_size_a": [
+        26.0,
+        24.0,
+        24.0
+      ],
+      "mode1_score_kcal_mol": -11.202,
+      "mode1_rmsd_a": 0.437,
+      "best_of_9_rmsd_a": 0.437,
+      "best_rmsd_mode": 1,
+      "gate_passed": true
+    }
+  },
+  "n_rows": 32
+}

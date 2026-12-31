@@ -1,0 +1,8 @@
+Region_cm-1,Ag_Shimadzu_Peak_cm-1,Ag_Transmittance_pct,Ag_Absorbance,Cu_Shimadzu_Peak_cm-1,Cu_Transmittance_pct,Cu_Absorbance,Delta_A_Cu_minus_Ag,Functional_Group_Assignment,Comparative_Interpretation,Literature_Reference
+3300-3450,3325.28,49.51,0.3053,3323.35,48.95,0.3103,0.005,O-H / N-H stretching (water + extract hydroxyls),"Water O-H dominates both; matrix shared, capping unproven",3401 (Pagolu); 3735.9 (Mohanta)
+2100-2250,2110.12,95.86,0.0184,2112.05,95.75,0.0188,0.0005,Weak band (water combination band ~2110 cm^-1),Minor in both; Cu also shows weak 2191.13 cm^-1,2358 (Pagolu); 2247.3 (Mohanta)
+1600-1650,1635.64,71.26,0.1472,1635.64,70.76,0.1502,0.003,H-O-H bending (water) overlapping C=O / aromatic C=C,Identical position in Ag and Cu; water overlap masks binding,1608/1616 (Pagolu); 1537.6/1717.1 (Mohanta)
+1350-1400,1386.82,91.3,0.0395,1386.82,90.31,0.0443,0.0047,C-H bending / C-N stretching (NO3- in Ag may contribute),Identical in Ag and Cu; matches leaf/stem 1388 cm^-1,1388 (Pagolu leaf & stem)
+1240-1280,Not observed,91.49,0.0386,1259.52,90.72,0.0423,0.0037,C-O stretching (phenols/alcohols/flavonoid ethers),Observed in Cu only; isolated by A_Cu - A_Ag water cancellation,Not observed in unwashed Ag
+1120-1170,Not observed,91.48,0.0387,1143.79,90.52,0.0433,0.0046,C-O-C stretching overlapping SO4^2- from CuSO4,Observed in Cu only; sulfate contribution cannot be excluded,1124/1131 in washed leaf/stem (Pagolu)
+Below 500,480.28,30.17,0.5205,468.7,28.71,0.5419,0.0214,Near-limit bands (480.28/420.48 Ag; 468.70/457.13/410.84 Cu),At 400 cm^-1 instrument limit; non-diagnostic without XRD/XPS,None reported <500 cm^-1

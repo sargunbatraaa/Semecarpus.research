@@ -1,0 +1,7 @@
+Sample,Category,B_subtilis_ZOI_mm,E_coli_ZOI_mm,Rel_Activity_B_subtilis_pct,Rel_Activity_E_coli_pct,Gram_Neg_to_Pos_Ratio,Notes
+Aqueous Seed Extract (100%),Test Extract,25.0,29.0,92.6,193.3,1.16,Active against both; exceeds Streptomycin against E. coli
+AgNPs Reaction Mixture (1:9),Metal Mixture,0.0,0.0,0.0,0.0,,No measurable zone (10% extract dilution; unconfirmed AgNPs)
+CuNPs Reaction Mixture (1:9),Metal Mixture,0.0,0.0,0.0,0.0,,No measurable zone (10% extract dilution; unpurified Cu species)
+Streptomycin (+ve Control),Positive Control,27.0,15.0,100.0,100.0,0.56,Reference antibiotic benchmark
+Distilled Water (-ve Control),Negative Control,0.0,0.0,0.0,0.0,,No inhibition (clean negative control)
+Ethanol (-ve Control),Negative Control,0.0,0.0,0.0,0.0,,No inhibition (clean negative control)

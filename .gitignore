@@ -1,0 +1,17 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+~$*
+
+# Temporary intermediate docking scratch files (keep final PDBs, ideal SDFs, and Table7/Fig7)
+data/structures/docking_work/

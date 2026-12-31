@@ -1,0 +1,706 @@
+{
+  "total": 35,
+  "references": [
+    {
+      "title": "Tetrahydroamentoflavone (THA) from Semecarpus anacardium as a potent inhibitor of xanthine oxidase",
+      "authors": [
+        "Arimboor R",
+        "Rangan M",
+        "Aravind SG",
+        "Arumughan C"
+      ],
+      "journal": "J. Ethnopharmacol.",
+      "year": 2011,
+      "volume": "133",
+      "page": "1117-20",
+      "doi": "10.1016/j.jep.2010.10.027",
+      "pmid": "20965242",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Arimboor2011",
+      "role": "Tetrahydroamentoflavone marker in SA",
+      "intext": "Arimboor et al., 2011"
+    },
+    {
+      "title": "New Substructure Filters for Removal of Pan Assay Interference Compounds (PAINS) from Screening Libraries and for Their Exclusion in Bioassays",
+      "authors": [
+        "Baell JB",
+        "Holloway GA"
+      ],
+      "journal": "J. Med. Chem.",
+      "year": 2010,
+      "volume": "53",
+      "page": "2719-2740",
+      "doi": "10.1021/jm901137j",
+      "pmid": "20131845",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Baell2010",
+      "role": "PAINS alerts",
+      "intext": "Baell and Holloway, 2010"
+    },
+    {
+      "title": "Feeling Nature's PAINS: Natural Products, Natural Product Drugs, and Pan Assay Interference Compounds (PAINS)",
+      "authors": [
+        "Baell JB"
+      ],
+      "journal": "J. Nat. Prod.",
+      "year": 2016,
+      "volume": "79",
+      "page": "616-628",
+      "doi": "10.1021/acs.jnatprod.5b00947",
+      "pmid": "26900761",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Baell2016",
+      "role": "Natural product PAINS caveats",
+      "intext": "Baell, 2016"
+    },
+    {
+      "title": "The DNA Gyrase B ATP binding domain of Escherichia coli in complex with a small molecule inhibitor",
+      "authors": [
+        "Bensen D",
+        "Akers-Rodriguez S",
+        "Lam T",
+        "Tari L"
+      ],
+      "journal": "Worldwide Protein Data Bank",
+      "year": 2014,
+      "volume": "",
+      "page": "",
+      "doi": "10.2210/pdb4kfg/pdb",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Bensen2014PDB",
+      "role": "PDB 4KFG crystal structure deposit",
+      "intext": "Bensen et al., 2014"
+    },
+    {
+      "title": "Lessons Learnt from Assembling Screening Libraries for Drug Discovery for Neglected Diseases",
+      "authors": [
+        "Brenk R",
+        "Schipani A",
+        "James D",
+        "Krasowski A",
+        "Gilbert IH",
+        "Frearson J",
+        "Wyatt PG"
+      ],
+      "journal": "ChemMedChem",
+      "year": 2008,
+      "volume": "3",
+      "page": "435-444",
+      "doi": "10.1002/cmdc.200700139",
+      "pmid": "18064617",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Brenk2008",
+      "role": "Brenk structural alerts",
+      "intext": "Brenk et al., 2008"
+    },
+    {
+      "title": "Synthesis, characterization and antioxidant activity copper-quercetin complex",
+      "authors": [
+        "Bukhari SB",
+        "Memon S",
+        "Mahroof-Tahir M",
+        "Bhanger M"
+      ],
+      "journal": "Spectrochim. Acta A Mol. Biomol. Spectrosc.",
+      "year": 2009,
+      "volume": "71",
+      "page": "1901-1906",
+      "doi": "10.1016/j.saa.2008.07.030",
+      "pmid": "18783981",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Bukhari2009",
+      "role": "Cu(II)-quercetin complex UV-Vis spectroscopy",
+      "intext": "Bukhari et al., 2009"
+    },
+    {
+      "title": "Functional insights from the structure of the 30S ribosomal subunit and its interactions with antibiotics",
+      "authors": [
+        "Carter AP",
+        "Clemons WM",
+        "Brodersen DE",
+        "Morgan-Warren RJ",
+        "Wimberly BT",
+        "Ramakrishnan V"
+      ],
+      "journal": "Nature",
+      "year": 2000,
+      "volume": "407",
+      "page": "340-348",
+      "doi": "10.1038/35030019",
+      "pmid": "11014183",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Carter2000",
+      "role": "Streptomycin 30S ribosomal subunit",
+      "intext": "Carter et al., 2000"
+    },
+    {
+      "title": "Antimicrobial activity of flavonoids",
+      "authors": [
+        "Cushnie TP",
+        "Lamb AJ"
+      ],
+      "journal": "Int. J. Antimicrob. Agents",
+      "year": 2005,
+      "volume": "26",
+      "page": "343-56",
+      "doi": "10.1016/j.ijantimicag.2005.09.002",
+      "pmid": "16323269",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Cushnie2005",
+      "role": "Antimicrobial activity of flavonoids",
+      "intext": "Cushnie and Lamb, 2005"
+    },
+    {
+      "title": "ESOL: Estimating Aqueous Solubility Directly from Molecular Structure",
+      "authors": [
+        "Delaney JS"
+      ],
+      "journal": "J. Chem. Inf. Comput. Sci.",
+      "year": 2004,
+      "volume": "44",
+      "page": "1000-1005",
+      "doi": "10.1021/ci034243x",
+      "pmid": "15154768",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Delaney2004",
+      "role": "ESOL aqueous solubility model",
+      "intext": "Delaney, 2004"
+    },
+    {
+      "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+      "authors": [
+        "Eberhardt J",
+        "Santos-Martins D",
+        "Tillack AF",
+        "Forli S"
+      ],
+      "journal": "J. Chem. Inf. Model.",
+      "year": 2021,
+      "volume": "61",
+      "page": "3891-3898",
+      "doi": "10.1021/acs.jcim.1c00203",
+      "pmid": "34278794",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Eberhardt2021",
+      "role": "AutoDock Vina 1.2.0",
+      "intext": "Eberhardt et al., 2021"
+    },
+    {
+      "title": "Redocking the PDB",
+      "authors": [
+        "Flachsenberg F",
+        "Ehrt C",
+        "Gutermuth T",
+        "Rarey M"
+      ],
+      "journal": "J. Chem. Inf. Model.",
+      "year": 2024,
+      "volume": "64",
+      "page": "219-237",
+      "doi": "10.1021/acs.jcim.3c01573",
+      "pmid": "38108627",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Flachsenberg2024",
+      "role": "Redocking validation benchmark",
+      "intext": "Flachsenberg et al., 2024"
+    },
+    {
+      "title": "Ligand efficiency: a useful metric for lead selection",
+      "authors": [
+        "Hopkins AL",
+        "Groom CR",
+        "Alex A"
+      ],
+      "journal": "Drug Discov. Today",
+      "year": 2004,
+      "volume": "9",
+      "page": "430-431",
+      "doi": "10.1016/S1359-6446(04)03069-7",
+      "pmid": "15109945",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Hopkins2004",
+      "role": "Ligand efficiency metric",
+      "intext": "Hopkins et al., 2004"
+    },
+    {
+      "title": "Crystal structures of Enoyl-ACP reductases I (FabI) and III (FabL) from B. subtilis",
+      "authors": [
+        "Kim KH",
+        "Ha BH",
+        "Kim SJ",
+        "Hong SK",
+        "Hwang KY",
+        "Kim EE"
+      ],
+      "journal": "J. Mol. Biol.",
+      "year": 2011,
+      "volume": "406",
+      "page": "403-15",
+      "doi": "10.1016/j.jmb.2010.12.003",
+      "pmid": "21185310",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Kim2011",
+      "role": "B. subtilis FabI/FabL crystal structures (3OIG)",
+      "intext": "Kim et al., 2011"
+    },
+    {
+      "title": "Chemotherapeutic Potential of AgNP Orchestrated Semecarpus anacardium Nut Extracts Against Ovarian Cancer Cell Line, PA-1",
+      "authors": [
+        "Lavudi K",
+        "Kokkanti RR",
+        "Patnaik S",
+        "Penchalaneni J"
+      ],
+      "journal": "Eur. J. Med. Health Res.",
+      "year": 2024,
+      "volume": "2",
+      "page": "51-62",
+      "doi": "10.59324/ejmhr.2024.2(2).05",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Lavudi2024",
+      "role": "SA methanolic nut AgNPs benchmark",
+      "intext": "Lavudi et al., 2024"
+    },
+    {
+      "title": "Green copper oxide nanoparticles for lead, nickel, and cadmium removal from contaminated water",
+      "authors": [
+        "Mahmoud AED",
+        "Al-Qahtani KM",
+        "Alflaij SO",
+        "Al-Qahtani SF",
+        "Alsamhan FA"
+      ],
+      "journal": "Sci. Rep.",
+      "year": 2021,
+      "volume": "11",
+      "page": "12547",
+      "doi": "10.1038/s41598-021-91093-7",
+      "pmid": "34131155",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Mahmoud2021",
+      "role": "Green copper oxide nanoparticles UV-Vis",
+      "intext": "Mahmoud et al., 2021"
+    },
+    {
+      "title": "How To Correctly Determine the Band Gap Energy of Modified Semiconductor Photocatalysts Based on UV-Vis Spectra",
+      "authors": [
+        "Makula P",
+        "Pacia M",
+        "Macyk W"
+      ],
+      "journal": "J. Phys. Chem. Lett.",
+      "year": 2018,
+      "volume": "9",
+      "page": "6814-6817",
+      "doi": "10.1021/acs.jpclett.8b02892",
+      "pmid": "30990726",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Makula2018",
+      "role": "Tauc plot proper application and pitfalls",
+      "intext": "Makula et al., 2018"
+    },
+    {
+      "title": "Isotope effects in liquid water by infrared spectroscopy. III. H₂O and D₂O spectra from 6000 to 0 cm⁻¹",
+      "authors": [
+        "Max JJ",
+        "Chapados C"
+      ],
+      "journal": "J. Chem. Phys.",
+      "year": 2009,
+      "volume": "131",
+      "page": "",
+      "doi": "10.1063/1.3258646",
+      "pmid": "19916610",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Max2009",
+      "role": "IR spectroscopy of liquid water",
+      "intext": "Max and Chapados, 2009"
+    },
+    {
+      "title": "Effectiveness of Semecarpus anacardium Linn. fruits in cancer and inflammatory diseases: A mini review",
+      "authors": [
+        "Mishra AK",
+        "SLN",
+        "Jain A",
+        "Jagtap CY",
+        "Dane G",
+        "Paroha S",
+        "Sahoo PK"
+      ],
+      "journal": "Fitoterapia",
+      "year": 2024,
+      "volume": "175",
+      "page": "105978",
+      "doi": "10.1016/j.fitote.2024.105978",
+      "pmid": "38685508",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Mishra2024",
+      "role": "SA fruits review",
+      "intext": "Mishra et al., 2024"
+    },
+    {
+      "title": "Anti-biofilm and Antibacterial Activities of Silver Nanoparticles Synthesized by the Reducing Activity of Phytoconstituents Present in the Indian Medicinal Plants",
+      "authors": [
+        "Mohanta YK",
+        "Biswas K",
+        "Jena SK",
+        "Hashem A",
+        "Abd Allah EF",
+        "Mohanta TK"
+      ],
+      "journal": "Front. Microbiol.",
+      "year": 2020,
+      "volume": "11",
+      "page": "1143",
+      "doi": "10.3389/fmicb.2020.01143",
+      "pmid": "32655511",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Mohanta2020",
+      "role": "SA leaf AgNPs benchmark",
+      "intext": "Mohanta et al., 2020"
+    },
+    {
+      "title": "Green synthesis of silver nanoparticles toward bio and medical applications: review study",
+      "authors": [
+        "Mousavi SM",
+        "Hashemi SA",
+        "Ghasemi Y",
+        "Atapour A",
+        "Amani AM",
+        "Savar Dashtaki A",
+        "Babapoor A",
+        "Arjmand O"
+      ],
+      "journal": "Artif. Cells Nanomed. Biotechnol.",
+      "year": 2018,
+      "volume": "46",
+      "page": "S855-S872",
+      "doi": "10.1080/21691401.2018.1517769",
+      "pmid": "30328732",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Mousavi2018",
+      "role": "Green synthesis of AgNPs review",
+      "intext": "Mousavi et al., 2018"
+    },
+    {
+      "title": "A biflavanone from Semecarpus anacardium",
+      "authors": [
+        "Murthy S"
+      ],
+      "journal": "Phytochemistry",
+      "year": 1983,
+      "volume": "22",
+      "page": "2636-2638",
+      "doi": "10.1016/0031-9422(83)80192-7",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Murthy1983",
+      "role": "SA biflavanone",
+      "intext": "Murthy, 1983"
+    },
+    {
+      "title": "Jeediflavanone, a biflavonoid from Semecarpus anacardium",
+      "authors": [
+        "Murthy S"
+      ],
+      "journal": "Phytochemistry",
+      "year": 1985,
+      "volume": "24",
+      "page": "1065-1069",
+      "doi": "10.1016/s0031-9422(00)83184-2",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Murthy1985",
+      "role": "SA jeediflavanone",
+      "intext": "Murthy, 1985"
+    },
+    {
+      "title": "Inhibition of soybean and potato lipoxygenases by bhilawanols from bhilawan (Semecarpus anacardium) nut shell liquid and some synthetic salicylic acid analogues",
+      "authors": [
+        "Nagabhushana KS",
+        "Umamaheshwari S",
+        "Tocoli FE",
+        "Prabhu SK",
+        "Green IR",
+        "Ramadoss CS"
+      ],
+      "journal": "J. Enzyme Inhib. Med. Chem.",
+      "year": 2002,
+      "volume": "17",
+      "page": "255-9",
+      "doi": "10.1080/1475636021000006243",
+      "pmid": "12530478",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Nagabhushana2002",
+      "role": "Bhilawanols from SA nut shell liquid",
+      "intext": "Nagabhushana et al., 2002"
+    },
+    {
+      "title": "Isolation and characterization of an anticancer catechol compound from Semecarpus anacardium",
+      "authors": [
+        "Nair PR",
+        "Melnick SJ",
+        "Wnuk SF",
+        "Rapp M",
+        "Escalon E",
+        "Ramachandran C"
+      ],
+      "journal": "J. Ethnopharmacol.",
+      "year": 2009,
+      "volume": "122",
+      "page": "450-456",
+      "doi": "10.1016/j.jep.2009.02.001",
+      "pmid": "19429311",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Nair2009",
+      "role": "SA-3C catechol from SA kernel",
+      "intext": "Nair et al., 2009"
+    },
+    {
+      "title": "Facile and Eco-Friendly Synthesis of Silver Nanoparticles using Semecarpus anacardium and their Antibacterial and Anticancer Activity",
+      "authors": [
+        "Pagolu KR",
+        "Gaurav G",
+        "Shivanarayana C",
+        "Rao DA"
+      ],
+      "journal": "Asian J. Chem.",
+      "year": 2024,
+      "volume": "36",
+      "page": "725-730",
+      "doi": "10.14233/ajchem.2024.31030",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Pagolu2024",
+      "role": "SA leaf/stem AgNPs benchmark",
+      "intext": "Pagolu et al., 2024"
+    },
+    {
+      "title": "Phytosynthesis of silver nanoparticles by Semecarpus anacardium L. leaf extract",
+      "authors": [
+        "Raju D",
+        "Hazra S",
+        "Mehta UJ"
+      ],
+      "journal": "Mater. Lett.",
+      "year": 2013,
+      "volume": "102-103",
+      "page": "5-7",
+      "doi": "10.1016/j.matlet.2013.03.091",
+      "pmid": null,
+      "verified_via": "Crossref REST API",
+      "cite_key": "Raju2013",
+      "role": "SA phytosynthesis AgNPs benchmark",
+      "intext": "Raju et al., 2013"
+    },
+    {
+      "title": "Predictive compound accumulation rules yield a broad-spectrum antibiotic",
+      "authors": [
+        "Richter MF",
+        "Drown BS",
+        "Riley AP",
+        "Garcia A",
+        "Shirai T",
+        "Svec RL",
+        "Hergenrother PJ"
+      ],
+      "journal": "Nature",
+      "year": 2017,
+      "volume": "545",
+      "page": "299-304",
+      "doi": "10.1038/nature22308",
+      "pmid": "28489819",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Richter2017",
+      "role": "eNTRy Gram-negative accumulation rules",
+      "intext": "Richter et al., 2017"
+    },
+    {
+      "title": "Antibacterial Anacardic Acid Derivatives",
+      "authors": [
+        "Saedtler M",
+        "Förtig N",
+        "Ohlsen K",
+        "Faber F",
+        "Masota N",
+        "Kowalick K",
+        "Holzgrabe U",
+        "Meinel L"
+      ],
+      "journal": "ACS Infect. Dis.",
+      "year": 2020,
+      "volume": "6",
+      "page": "1674-1685",
+      "doi": "10.1021/acsinfecdis.9b00378",
+      "pmid": "32519844",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Saedtler2020",
+      "role": "Antibacterial anacardic acid derivatives",
+      "intext": "Saedtler et al., 2020"
+    },
+    {
+      "title": "Semecarpus anacardium Linn.: A review",
+      "authors": [
+        "Semalty M",
+        "Semalty A",
+        "Badola A",
+        "Joshi G",
+        "Rawat MSM"
+      ],
+      "journal": "Pharmacogn. Rev.",
+      "year": 2010,
+      "volume": "4",
+      "page": "88",
+      "doi": "10.4103/0973-7847.65328",
+      "pmid": "22228947",
+      "verified_via": "Crossref REST API",
+      "cite_key": "Semalty2010",
+      "role": "SA phytochemistry review",
+      "intext": "Semalty et al., 2010"
+    },
+    {
+      "title": "Acute and sub acute studies of catechol derivatives from Semecarpus anacardium",
+      "authors": [
+        "Sundaram R",
+        "Karuppaiah M",
+        "Shanthi P",
+        "Sachdanandam P"
+      ],
+      "journal": "Toxicol. Rep.",
+      "year": 2018,
+      "volume": "5",
+      "page": "231-239",
+      "doi": "10.1016/j.toxrep.2018.01.004",
+      "pmid": "29854594",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Sundaram2018",
+      "role": "SA catechol derivatives toxicity",
+      "intext": "Sundaram et al., 2018"
+    },
+    {
+      "title": "Tricyclic GyrB/ParE (TriBE) inhibitors: a new class of broad-spectrum dual-targeting antibacterial agents",
+      "authors": [
+        "Tari LW",
+        "Li X",
+        "Trzoss M",
+        "Bensen DC",
+        "Chen Z",
+        "Lam T",
+        "Zhang J",
+        "Lee SJ",
+        "Hough G",
+        "Phillipson D",
+        "Akers-Rodriguez S",
+        "Cunningham ML",
+        "Kwan BP",
+        "Nelson KJ",
+        "Castellano A",
+        "Locke JB",
+        "Brown-Driver V",
+        "Murphy TM",
+        "Ong VS",
+        "Pillar CM",
+        "Shinabarger DL",
+        "Nix J",
+        "Lightstone FC",
+        "Wong SE",
+        "Nguyen TB",
+        "Shaw KJ",
+        "Finn J"
+      ],
+      "journal": "PLoS One",
+      "year": 2013,
+      "volume": "8",
+      "page": "e84409",
+      "doi": "10.1371/journal.pone.0084409",
+      "pmid": "24386374",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Tari2013",
+      "role": "GyrB/ParE inhibitors (Tari/Bensen)",
+      "intext": "Tari et al., 2013"
+    },
+    {
+      "cite_key": "Trott2010",
+      "title": "AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+      "authors": [
+        "Trott O",
+        "Olson AJ"
+      ],
+      "journal": "J. Comput. Chem.",
+      "year": 2010,
+      "volume": "31",
+      "page": "455-61",
+      "doi": "10.1002/jcc.21334",
+      "pmid": "19499576",
+      "verified_via": "PubMed E-utilities",
+      "role": "AutoDock Vina",
+      "intext": "Trott and Olson, 2010"
+    },
+    {
+      "title": "Structural aspects of antioxidant activity of flavonoids",
+      "authors": [
+        "van Acker SA",
+        "van den Berg DJ",
+        "Tromp MN",
+        "Griffioen DH",
+        "van Bennekom WP",
+        "van der Vijgh WJ",
+        "Bast A"
+      ],
+      "journal": "Free Radic. Biol. Med.",
+      "year": 1996,
+      "volume": "20",
+      "page": "331-42",
+      "doi": "10.1016/0891-5849(95)02047-0",
+      "pmid": "8720903",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "vanAcker1996",
+      "role": "Flavonoid metal chelation sites",
+      "intext": "van Acker et al., 1996"
+    },
+    {
+      "title": "Mango Dermatitis After Urushiol Sensitization",
+      "authors": [
+        "Yoo MJ",
+        "Carius BM"
+      ],
+      "journal": "Clin. Pract. Cases Emerg. Med.",
+      "year": 2019,
+      "volume": "3",
+      "page": "361-363",
+      "doi": "10.5811/cpcem.2019.6.43196",
+      "pmid": "31763588",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Yoo2019",
+      "role": "Urushiol sensitization dermatitis",
+      "intext": "Yoo and Carius, 2019"
+    },
+    {
+      "title": "Idealizing Tauc Plot for Accurate Bandgap Determination of Semiconductor with Ultraviolet-Visible Spectroscopy: A Case Study for Cubic Boron Arsenide",
+      "authors": [
+        "Zhong H",
+        "Pan F",
+        "Yue S",
+        "Qin C",
+        "Hadjiev V",
+        "Tian F",
+        "Liu X",
+        "Lin F",
+        "Wang Z",
+        "Bao J"
+      ],
+      "journal": "J. Phys. Chem. Lett.",
+      "year": 2023,
+      "volume": "14",
+      "page": "6702-6708",
+      "doi": "10.1021/acs.jpclett.3c01416",
+      "pmid": "37467492",
+      "verified_via": "PubMed E-utilities",
+      "cite_key": "Zhong2023",
+      "role": "Idealizing Tauc plot determination",
+      "intext": "Zhong et al., 2023"
+    }
+  ]
+}

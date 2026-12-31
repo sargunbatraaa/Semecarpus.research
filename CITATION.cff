@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset, analysis code (src/01_*.py to src/05c_*.py), or supplementary tables, please cite this repository as below."
+title: "Aqueous Partitioning, Copper-Dominated Spectroscopic Response, and Redocking-Validated Antibacterial Docking of Semecarpus anacardium Seed Extract"
+type: software
+authors:
+  - family-names: Batra
+    given-names: Sargunsingh Jasmeetsingh
+    orcid: "https://orcid.org/0009-0002-8314-6947"
+    email: "sargunbatraa@gmail.com"
+    affiliation: "Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, Maharashtra, India"
+  - family-names: Hirap
+    given-names: Yash Chandrakant
+    affiliation: "Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, Maharashtra, India"
+repository-code: "https://github.com/sargunbatraaa/Semecarpus.research"
+date-released: "2026-12-30"
+keywords:
+  - Semecarpus anacardium
+  - UV-Vis spectroscopy
+  - FTIR spectroscopy
+  - phytochemical partitioning
+  - copper complexation
+  - molecular docking
+  - antibacterial activity
+  - reproducible preprint

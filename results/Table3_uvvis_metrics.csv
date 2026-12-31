@@ -1,0 +1,11 @@
+Sample_or_Model,Spectral_Feature,Position_nm_or_eV,Raw_Absorbance_or_Amp,Delta_A_vs_Extract,FWHM_nm,Interpretation
+Seed Extract (Raw),250-300 nm UV Band,288.0,0.208265,0.0,,Conjugated organic phytoconstituents (flavonoid/aromatic)
+Ag Mixture (1:9),250-300 nm UV Band,287.8,0.250174,0.04206500000000002,,Identical peak shape to extract; flat vertical offset
+Ag Mixture (1:9),400-450 nm SPR Window,,0.23596913944223108,0.043812733067729086,,No Ag SPR peak detected (lit: 420-446 nm); AgNP formation unsupported
+Cu Mixture (1:9),265-275 nm UV Band,269.6,0.477707,0.338354,,New UV feature absent from extract; Cu(II)-extract interaction
+Cu Mixture (1:9),284-294 nm UV Band,289.2,0.421504,0.21379299999999998,,Shifted/perturbed extract UV region
+Cu Mixture (1:9),400-450 nm Main Band,432.6,0.864615,0.672389,30.82,Discrete new Cu species (baseline-corr A=0.4618); tentatively Cu2O or Cu(II)-flavonoid complex
+Cu Deconvolution Comp 1,Blue-Side Shoulder (Gaussian 1),421.95,0.3607,,32.24,2-Gaussian fit R^2=0.99736; 2nd-deriv minimum at 417.8 nm
+Cu Deconvolution Comp 2,Primary Component (Gaussian 2),434.35,0.2058,,10.98,2-Gaussian fit R^2=0.99736; 2nd-deriv minimum at 433.8 nm
+Cu Tauc Direct-Allowed,Apparent Optical Band Gap (Eg),2.805,,,,"Linear edge 435-439 nm (R^2=0.99961); Eg=2.805 eV (above bulk Cu2O ~2.1-2.2 eV, consistent with Cu(II)-flavonoid LMCT or ultrasmall oxide)"
+Cu Mixture (1:9),535-560 nm Weak Feature,545.8,0.417237,0.23874900000000002,,No distinct metallic Cu0 SPR (550-600 nm); raised baseline ~0.40 AU

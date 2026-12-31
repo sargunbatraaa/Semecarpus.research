@@ -1,0 +1,8 @@
+Parameter,Present_Study_Condition,Literature_Benchmark
+Plant Material,"Semecarpus anacardium mature seeds (washed, shade-dried 7-10 days)",Leaf (Mohanta 2020); Leaf/Stem (Pagolu 2024); Methanolic nut (Lavudi 2022)
+Aqueous Extraction,"10 g seed powder in 100 mL distilled water; 60-70 C, 30 min, stirring; Whatman No. 1; stored 4 C",Leaf boiled / 70-80 C aqueous (Pagolu 2024); methanolic nut (Lavudi 2022)
+Metal Precursors,1 mM AgNO3 (200 mL) and 1 mM CuSO4.5H2O (200 mL) in distilled water (colourless),1 mM AgNO3 only in published S. anacardium studies; no prior Cu report
+Extract : Metal Ratio,1:9 (v/v) (10 mL extract + 90 mL metal salt solution),1:9 (Mohanta 2020); 1:4 (Pagolu 2024); 1:2 (Lavudi 2022)
+Temperature & pH,Room temperature (no heating); unadjusted native pH,60 C overnight at pH 7.5 (Mohanta 2020); heated 5 h (Pagolu 2024)
+Incubation & Workup,"24 h (Ag flask foil-wrapped); unwashed, unpurified aqueous mixtures","Centrifuged, washed, dried purified NPs (Mohanta 2020; Pagolu 2024)"
+Visual Response,"Within 5 min: Ag dark brown, Cu reddish-brown; 1:9 extract:dw control pale brown",Dark brown colour change accompanied by confirmed Ag SPR band
